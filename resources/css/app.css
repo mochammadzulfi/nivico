@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand: #27387e;
+    --color-brand-dark: #1f2d65;
+    --color-soft: #f6f8fc;
+    --color-line: #e6ebf4;
+    --color-muted: #6b7894;
+    --color-ink: #10214a;
+    --color-accent: #ffb703;
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Komponen util kecil yang sering dipakai (replikasi gaya prototype) */
+@layer components {
+    .btn-brand { @apply bg-[var(--color-brand)] text-white font-extrabold rounded-lg px-5 py-3 transition hover:brightness-110; }
+    .card-product { @apply border border-[var(--color-line)] rounded-lg bg-white overflow-hidden relative transition hover:-translate-y-1 hover:shadow-[0_14px_35px_rgba(10,30,80,.08)]; }
+    .field-label { @apply block text-xs font-extrabold mb-2 text-[#2c3e66]; }
+    .field-input { @apply w-full border border-[var(--color-line)] rounded-lg h-11 px-3 outline-none focus:border-[var(--color-brand)]; }
+}
